@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <style>
+      body {
+        font-family: sans-serif; padding: 12px; width: 320px;
+      }
+      .row {
+        display: flex; gap: 8px; margin: 8px 0;
+      }
+      input, button {
+        padding: 8px; border: 1px solid #ddd; border-radius: 8px; flex: 1;
+      }
+      .muted {
+        color: #666; font-size: 12px;
+      }
+      .tabs {
+        display:flex; gap:8px; margin-bottom:8px;
+      }
+      .tabs button {
+        flex:1;
+      }
+      .hidden {
+        display:none;
+      }
+      button:hover {
+        background-color: antiquewhite;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Locked</h2>
+    
+    <form id="loginForm">
+      <div class="row">
+        <input id="loginPass" type="password" placeholder="Password" autocomplete="current-password"/>
+      </div>
+      <div class="row">
+        <button id="enterButton" type="submit">Enter</button>
+      </div>
+      <hr>
+      <div class="tabs">
+        <button id="setPasswordButton">Set Password</button>
+      </div>
+    </form>
+
+    
+    <form id="setPasswordForm" class="hidden">
+      <div class="row">
+        <input id="oldPass" type="password" placeholder="Old password"/>
+      </div>
+      <div class="row">
+        <input id="newPass" type="password" placeholder="New password" autocomplete="new-password"/>
+      </div>
+      <div class="row">
+        <input id="newPass2" type="password" placeholder="Confirm password" autocomplete="new-password"/>
+      </div>
+      <div class="row">
+        <button type="submit">Save Password</button>
+      </div>
+      <div class="row">
+        <button id="backButton">Back</button>
+      </div>
+      <div id="setMsg" class="muted"></div>
+    </form>
+
+    <script src="login.js"></script>
+  </body>
+</html>
+
